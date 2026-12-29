@@ -1,0 +1,13 @@
+diff -Nru grub2-2.14/debian/changelog grub2-2.14/debian/changelog
+--- grub2-2.14/debian/changelog	2026-06-23 12:04:12.000000000 -0300
++++ grub2-2.14/debian/changelog	2026-09-30 22:41:57.000000000 -0300
+@@ -1,3 +1,9 @@
++grub2 (2.14-3~bpo13+synex1) trixie; urgency=medium
++
++  * Backport Debian GRUB 2.14-3 for Synex 13 with LUKS2 Argon2 support.
++
++ -- Synex Team <root@synex.ar>  Wed, 30 Sep 2026 22:41:57 -0300
++
+ grub2 (2.14-3) unstable; urgency=medium
+ 
+   * Really do not append file/line prefixes to error message
